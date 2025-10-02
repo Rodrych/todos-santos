@@ -1,0 +1,62 @@
+*{ padding: 1px; margin: 1px;}
+.pagina{
+    display: grid;
+    grid-template-columns: 3fr;
+    grid-template-rows: 4fr;
+    gap: 15px;
+    background-color: #89bbe4;
+    flex-wrap: wrap;
+}
+.cajas1{
+    grid-column: 1/30;
+    grid-row: 1/2;
+}
+.cajas2{
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.cajas3{
+    grid-column: 2/30;
+    grid-row: 2/3;
+}
+.cajas4{
+    align-self: flex-end;
+    grid-column: 1/30;
+    grid-row: 3/4;
+    text-align: center;
+    line-height: 3;
+    width: 100%;
+}
+.serifa{
+    font-size: 18px;
+}
+p{
+    font-size: 20px;
+}
+.style{
+    text-align: center;
+    font-family: serif;
+}
+.historia{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aquamarine;
+}
+.costumbres{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(74, 209, 164);
+}
+.imgcostumbres{
+    text-align: center;
+}
+.card{
+    text-align: center;
+}
+.gastronomias{
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(219, 84, 35);
+}
+
+
